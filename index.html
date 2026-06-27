@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欢迎 · 我的网站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="home" class="hero">
+    <div class="hero-phone">
+      <div class="phone-scene" id="phoneScene">
+        <div class="phone-3d" id="phone3d">
+          <div class="phone-device">
+            <div class="phone-side phone-side--left"></div>
+            <div class="phone-side phone-side--right"></div>
+            <div class="phone-face phone-face--back">
+              <div class="phone-camera-bar">
+                <span class="camera-lens"></span>
+                <span class="camera-lens"></span>
+                <span class="camera-lens"></span>
+              </div>
+              <span class="phone-logo"></span>
+            </div>
+            <div class="phone-face phone-face--front">
+              <div class="phone-bezel">
+                <div class="dynamic-island"></div>
+                <div class="phone-display">
+                  <span class="display-time">9:41</span>
+                  <span class="display-label">iPhone 17 Pro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="phone-hint">拖拽或移动鼠标 · 360° 旋转</p>
+    </div>
+
+    <div class="hero-carousel">
+      <div class="carousel-header">
+        <h2>世界杯球星</h2>
+        <p>传奇与现役巨星</p>
+      </div>
+      <div class="carousel" id="starCarousel">
+        <button class="carousel-btn carousel-btn--prev" aria-label="上一位">‹</button>
+        <div class="carousel-track-wrap">
+          <div class="carousel-track" id="carouselTrack">
+            <article class="star-slide active" data-index="0">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg" alt="梅西">
+              <div class="star-info">
+                <h3>梅西</h3>
+                <p>阿根廷 · 前锋 · 2022 世界杯冠军</p>
+              </div>
+            </article>
+            <article class="star-slide" data-index="1">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="C罗">
+              <div class="star-info">
+                <h3>C 罗</h3>
+                <p>葡萄牙 · 前锋 · 5 届世界杯</p>
+              </div>
+            </article>
+            <article class="star-slide" data-index="2">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Picture_with_Mbapp%C3%A9_%28cropped%29.jpg" alt="姆巴佩">
+              <div class="star-info">
+                <h3>姆巴佩</h3>
+                <p>法国 · 前锋 · 2018 世界杯冠军</p>
+              </div>
+            </article>
+            <article class="star-slide" data-index="3">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Neymar_Jr._with_Al_Hilal%2C_3_October_2023_%28cropped%29.jpg" alt="内马尔">
+              <div class="star-info">
+                <h3>内马尔</h3>
+                <p>巴西 · 前锋 · 世界杯最佳阵容</p>
+              </div>
+            </article>
+            <article class="star-slide" data-index="4">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Luka_Modri%C4%87_2018_%28cropped%29.jpg" alt="莫德里奇">
+              <div class="star-info">
+                <h3>莫德里奇</h3>
+                <p>克罗地亚 · 中场 · 2018 金球奖</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="carousel-btn carousel-btn--next" aria-label="下一位">›</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="features" class="features">
+    <h2>网站特色</h2>
+    <p class="section-desc">轻量、快速、易于定制</p>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>极速加载</h3>
+        <p>纯 HTML / CSS / JS，无需构建工具，打开即用。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">📱</div>
+        <h3>响应式设计</h3>
+        <p>在手机、平板和电脑上都能获得良好体验。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <h3>现代美学</h3>
+        <p>简洁的排版与配色，专注内容本身。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-text">
+      <h2>关于本站</h2>
+      <p>这是一个简单的静态网站模板，你可以自由修改文字、颜色和布局，把它变成属于自己的主页、作品集或项目介绍页。</p>
+      <p>所有代码都在本地，没有后端依赖，部署到任意静态托管平台即可上线。</p>
+    </div>
+    <div class="about-stats">
+      <div class="stat">
+        <span class="stat-num">3</span>
+        <span class="stat-label">核心文件</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">0</span>
+        <span class="stat-label">依赖包</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">可能性</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>联系我</h2>
+    <p class="section-desc">有任何想法？欢迎留言</p>
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <label for="name">姓名</label>
+        <input type="text" id="name" name="name" placeholder="你的名字" required>
+      </div>
+      <div class="form-row">
+        <label for="email">邮箱</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-row">
+        <label for="message">留言</label>
+        <textarea id="message" name="message" rows="4" placeholder="想说点什么..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">发送消息</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 MySite · 用 ❤️ 制作</p>
+  </footer>
+
+  <nav class="nav">
+    <a href="#" class="logo" aria-label="首页">
+      <img src="assets/logo.svg" alt="amplemarket" class="logo-img" width="199" height="26">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">首页</a></li>
+      <li><a href="#features">特色</a></li>
+      <li><a href="#about">关于</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+    <button class="menu-btn" aria-label="打开菜单">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
